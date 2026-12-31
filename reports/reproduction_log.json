@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "python": "3.12.16",
+  "source_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "original_and_rerun": [
+    {
+      "file": "results.json",
+      "original_sha256": "b3214c530aa374151b723faddf98d13a284c4a98a0dc4608cc21400cde19e476",
+      "rerun_sha256": "5f1ea01bf3d3804fe6c131a21bc85b2db371afbf9b70dabfd5cef6f01b172ec4",
+      "byte_equal": false
+    },
+    {
+      "file": "selection.json",
+      "original_sha256": "765006809b4240c91ccdf9cb2c0b523eb4dcb96543c663a899e92c4899890f32",
+      "rerun_sha256": "f07bebc66bc4c4dbdac61a8a788a3b2e85b94f1fff9ebc83cede12eeb2ba429f",
+      "byte_equal": false
+    }
+  ],
+  "scope": "Full model rerun, floating point tolerance, same reported metrics."
+}

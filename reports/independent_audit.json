@@ -1,0 +1,17 @@
+{
+  "engines": 100,
+  "rmse": 29.45923453376091,
+  "mae": 21.393083960536764,
+  "bias": 10.037701496388458,
+  "overestimate_count": 64,
+  "absolute_error_p90": 47.48401795633564,
+  "rmse_bootstrap_95_interval": [
+    24.28069853271514,
+    34.57774359842139
+  ],
+  "paired_rmse_reduction_bootstrap_95_interval": [
+    0.0951186056739948,
+    0.3988823079527536
+  ],
+  "note": "Paired engine resampling of a fixed simulated test set (5000 replicates, seed 42); no retraining or real-fleet inference."
+}
